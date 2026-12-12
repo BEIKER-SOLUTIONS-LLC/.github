@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[https://beiker.ai/assets/hero-panorama-2400.jpg](https://beiker.ai/assets/github-org-banner-1500x375.png)" alt="BEIKER SOLUTIONS LLC" width="100%">
+    <img src="https://beiker.ai/assets/github-org-banner-1500x375.png" alt="BEIKER SOLUTIONS LLC" width="100%">
 </p>
 
 <h1 align="center">BEIKER SOLUTIONS LLC</h1>
